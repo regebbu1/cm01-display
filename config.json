@@ -1,0 +1,9 @@
+{
+  "fps": 60,
+  "bitrate": "8M",
+  "bufsize": "500k",
+  "port": 27189,
+  "capture": "auto",
+  "adb_path": "adb",
+  "python_path": "python"
+}

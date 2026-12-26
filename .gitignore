@@ -1,0 +1,10 @@
+logs/
+bin/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.jar
+*.log
+*.old
